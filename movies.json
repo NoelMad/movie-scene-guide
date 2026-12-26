@@ -1,0 +1,24 @@
+[
+  {
+    "title": "Sample Movie Title",
+    "year": 2024,
+    "rating": "PG-13",
+    "scenes": [
+      {
+        "timestamp": "00:12:30",
+        "category": "Action",
+        "description": "Opening chase scene."
+      },
+      {
+        "timestamp": "00:45:10",
+        "category": "Nudity Advisory",
+        "description": "Brief non-explicit nudity during a scene transition."
+      },
+      {
+        "timestamp": "01:20:00",
+        "category": "Plot",
+        "description": "Main character discovers the hidden clue."
+      }
+    ]
+  }
+]
